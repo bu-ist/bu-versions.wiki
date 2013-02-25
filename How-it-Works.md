@@ -1,0 +1,3 @@
+BU Versions uses special "alternate" custom post types to track changes for alternate content.
+
+Coming soon...
