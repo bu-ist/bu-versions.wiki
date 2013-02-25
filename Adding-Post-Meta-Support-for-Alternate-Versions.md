@@ -5,6 +5,7 @@ is "published" the data will overwrite the data stored in each meta key of the
 original.
 
 ```php
+<?php
 function foo_register_alt_version_features($features) {
 	$features['feature_name'] = array(
 		'_foo_meta_key1',
